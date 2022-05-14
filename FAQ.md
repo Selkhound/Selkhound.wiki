@@ -1,0 +1,1 @@
+This page serves to aggregate our most frequently asked questions.
